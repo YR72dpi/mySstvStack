@@ -5,7 +5,7 @@ After=sound.target
 [Service]
 Type=simple
 User=pi
-WorkingDirectory=/home/pi/sstv
+WorkingDirectory=/home/pi/mySstvStack
 ExecStart=/home/pi/mySstvStack/loop_r36.sh
 Restart=on-failure
 RestartSec=5
