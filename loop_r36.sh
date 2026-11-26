@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # Émission Robot36 toutes les 60 secondes
