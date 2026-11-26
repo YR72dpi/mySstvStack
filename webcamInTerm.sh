@@ -22,7 +22,7 @@ while true; do
     clear
     jp2a --width=100 --colors --border "$FILE"
 
-    sleep 2
+    sleep 3
 # Appuie sur q pour valider l'image
     read -rsn1 -t 0.1 key
 
