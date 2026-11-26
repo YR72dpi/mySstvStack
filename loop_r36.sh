@@ -2,7 +2,7 @@
 #!/bin/bash
 
 # Émission Robot36 toutes les 60 secondes
-INTERVAL=60
+INTERVAL=90
 EMIT_DURATION=36
 
 while true; do
